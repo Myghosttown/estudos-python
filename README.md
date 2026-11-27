@@ -1,2 +1,5 @@
 # estudos-python
-Meu estudo sobre Python.
+Meus estudos sobre Python.
+
+Seja livre de olhar meus codigos e projetos
+Meus projetos via python serão disponíveis aqui.
